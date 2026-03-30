@@ -1,0 +1,214 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "4fe14fe8-86c1-4ce5-89af-92dd9d97485a",
+  "location" : "data/processed/agri/silver_sensor_readings",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1774813565340,
+  "last-column-id" : 28,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "sensor_id",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "raw_timestamp",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "event_timestamp",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 4,
+      "name" : "reading_type",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "value",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 6,
+      "name" : "battery_level",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 7,
+      "name" : "record_hash",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 8,
+      "name" : "source_file",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 9,
+      "name" : "source_file_date",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 10,
+      "name" : "run_id",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 11,
+      "name" : "ingest_ts",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 12,
+      "name" : "ingest_date",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 13,
+      "name" : "value_filled",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 14,
+      "name" : "value_mean",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 15,
+      "name" : "value_std",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 16,
+      "name" : "z_score",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 17,
+      "name" : "processed_value",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 18,
+      "name" : "calibration_multiplier",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 19,
+      "name" : "calibration_offset",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 20,
+      "name" : "normalized_value",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 21,
+      "name" : "event_timestamp_local",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 22,
+      "name" : "event_timestamp_iso8601",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 23,
+      "name" : "event_date",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 24,
+      "name" : "expected_range",
+      "required" : false,
+      "type" : {
+        "type" : "list",
+        "element-id" : 28,
+        "element" : "double",
+        "element-required" : false
+      }
+    }, {
+      "id" : 25,
+      "name" : "range_min",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 26,
+      "name" : "range_max",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 27,
+      "name" : "anomalous_reading",
+      "required" : false,
+      "type" : "boolean"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ {
+      "name" : "event_date",
+      "transform" : "identity",
+      "source-id" : 23,
+      "field-id" : 1000
+    }, {
+      "name" : "sensor_id",
+      "transform" : "identity",
+      "source-id" : 1,
+      "field-id" : 1001
+    } ]
+  } ],
+  "last-partition-id" : 1001,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "root",
+    "write.format.default" : "parquet",
+    "write.parquet.compression-codec" : "snappy"
+  },
+  "current-snapshot-id" : 2952792420985869932,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 2952792420985869932,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 2952792420985869932,
+    "timestamp-ms" : 1774813565340,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1774813549919",
+      "added-data-files" : "5",
+      "added-records" : "30",
+      "added-files-size" : "48711",
+      "changed-partition-count" : "5",
+      "total-records" : "30",
+      "total-files-size" : "48711",
+      "total-data-files" : "5",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0"
+    },
+    "manifest-list" : "data/processed/agri/silver_sensor_readings/metadata/snap-2952792420985869932-1-f6340f5c-1616-47aa-82d6-0ae99c0a59f2.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1774813565340,
+    "snapshot-id" : 2952792420985869932
+  } ],
+  "metadata-log" : [ ]
+}

@@ -1,0 +1,114 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "10aba523-6292-448a-b3a1-6495f9cba4f1",
+  "location" : "data/processed/agri/gold_sensor_metrics_detail",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1774813575738,
+  "last-column-id" : 8,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "sensor_id",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 2,
+      "name" : "reading_type",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 3,
+      "name" : "event_timestamp_local",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 4,
+      "name" : "event_timestamp_iso8601",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "event_date",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 6,
+      "name" : "normalized_value",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 7,
+      "name" : "anomalous_reading",
+      "required" : false,
+      "type" : "boolean"
+    }, {
+      "id" : 8,
+      "name" : "record_hash",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ {
+      "name" : "event_date",
+      "transform" : "identity",
+      "source-id" : 5,
+      "field-id" : 1000
+    }, {
+      "name" : "sensor_id",
+      "transform" : "identity",
+      "source-id" : 1,
+      "field-id" : 1001
+    } ]
+  } ],
+  "last-partition-id" : 1001,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "root",
+    "write.format.default" : "parquet",
+    "write.parquet.compression-codec" : "snappy"
+  },
+  "current-snapshot-id" : 4510520268636776558,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 4510520268636776558,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 4510520268636776558,
+    "timestamp-ms" : 1774813575738,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1774813549919",
+      "added-data-files" : "5",
+      "added-records" : "30",
+      "added-files-size" : "16396",
+      "changed-partition-count" : "5",
+      "total-records" : "30",
+      "total-files-size" : "16396",
+      "total-data-files" : "5",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0"
+    },
+    "manifest-list" : "data/processed/agri/gold_sensor_metrics_detail/metadata/snap-4510520268636776558-1-9b4ab829-26bc-4214-9700-55497e2ef23f.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1774813575738,
+    "snapshot-id" : 4510520268636776558
+  } ],
+  "metadata-log" : [ ]
+}

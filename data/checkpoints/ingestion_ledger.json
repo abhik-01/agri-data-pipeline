@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "data/raw/sample_sensor_data.parquet",
+      "name": "sample_sensor_data.parquet",
+      "fingerprint": "c991d66e6cee05610da8334c8de2b6a42ead6f693f351f7ddc391880880c3a60",
+      "size_bytes": 4169,
+      "modified_ts": "1774677518.7498136",
+      "status": "success",
+      "run_id": "d7a18ad9-5500-4103-ab9b-9f05a88be437",
+      "updated_at": "2026-03-29T19:46:01.416118+00:00",
+      "error": null,
+      "metrics": {
+        "valid_records": 30,
+        "invalid_records": 0,
+        "bronze_records_written": 30,
+        "schema_evolution": {
+          "bronze": {
+            "added_columns": [],
+            "promoted_columns": [],
+            "incompatible_columns": []
+          },
+          "quarantine": {
+            "added_columns": [],
+            "promoted_columns": [],
+            "incompatible_columns": []
+          }
+        }
+      }
+    }
+  ]
+}

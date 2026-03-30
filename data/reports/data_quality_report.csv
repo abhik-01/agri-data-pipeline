@@ -1,0 +1,8 @@
+metric_name,sensor_id,reading_type,metric_value,details
+missing_value_pct,,humidity,0.0,percentage of missing normalized values
+missing_value_pct,,temperature,0.0,percentage of missing normalized values
+anomalous_reading_pct,,humidity,0.0,percentage of anomalous readings
+anomalous_reading_pct,,temperature,0.0,percentage of anomalous readings
+range_violation_count,,humidity,0.0,count of values outside configured range
+range_violation_count,,temperature,0.0,count of values outside configured range
+type_validation_issue_count,,,30.0,"invalid timestamp/value rows, ISO format issues, or NaN numeric values"

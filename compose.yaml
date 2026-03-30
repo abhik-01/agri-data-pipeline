@@ -1,0 +1,7 @@
+services:
+  spark-pipeline:
+    build: .
+    container_name: agri-pipeline
+    working_dir: /app
+    volumes:
+      - ./data:/app/data
